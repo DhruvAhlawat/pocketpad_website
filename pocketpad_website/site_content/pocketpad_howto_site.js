@@ -149,9 +149,9 @@ export const PocketPadHowToContent = {
           "Open Companion on Windows. On your phone, open PocketPad → <strong>Connect</strong> → choose <strong>Wi‑Fi</strong> → tap your PC when it appears in the list.",
       },
       {
-        title: "Enter pairing code (Universal layouts)",
+        title: "Pairing code (optional)",
         body_html:
-          "For <strong>Universal keyboard & mouse</strong> layouts, open Companion <strong>Settings</strong> and enter the 6-digit code shown on the phone when prompted.",
+          "No code is needed by default. If you turn on the pairing code in Companion, enter it on your phone when asked.",
       },
       {
         title: "Multiplayer",

@@ -16,6 +16,20 @@
  */
 export const PocketPadWhatsNewEntries = [
   {
+    version: "2.5.0",
+    date: "2026-11-30",
+    summary: "No pairing code needed.",
+    new: [
+      "Available in 17 languages, following your Windows language.",
+      "A Setup & settings tab walks you through installing the controller driver and detects it without a restart.",
+    ],
+    improved: [
+      "Keyboard & mouse (Universal) layouts now connect without a pairing code. To require one, turn it on in Setup & settings. If you already chose a setting, it is kept.",
+      "The pairing code stays the same after a restart, so a phone that saved it isn’t asked again. “New code” changes it.",
+    ],
+    fixed: [],
+  },
+  {
     version: "2.4.1",
     date: "2026-09-26",
     summary: "Bigger game nights and far more reliable connections.",

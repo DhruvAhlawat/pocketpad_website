@@ -25,7 +25,7 @@
   "How do I connect PocketPad instantly via Bluetooth?",
   "1) Install PocketPad on Android. 2) In the app, choose <strong>Bluetooth</strong> transport and tap <strong>Prepare for pairing</strong>. 3) On your PC/Mac/TV, open Bluetooth settings → Add device → select your phone. 4) In PocketPad, pick a layout and start controlling. See the <a href=\"./how-to.html\">How-to guide</a> for details.",
   "How do I connect PocketPad over Wi‑Fi with Companion?",
-  "1) Install PocketPad Companion on Windows (installer EXE from the overview page). 2) Allow private network access in Windows Firewall. 3) Put phone and PC on the same Wi‑Fi. 4) Open Companion, then in PocketPad tap <strong>Connect</strong> and choose your PC. 5) For Universal keyboard/mouse, enter the 6-digit code from Companion Settings.",
+  "1) Install PocketPad Companion on Windows (installer EXE from the overview page). 2) Allow private network access in Windows Firewall. 3) Put phone and PC on the same Wi‑Fi. 4) Open Companion, then in PocketPad tap <strong>Connect</strong> and choose your PC. 5) No code is needed by default. If you turn on the pairing code in Companion, enter it on your phone when asked.",
   "Connection &amp; performance",
   "Should I use Bluetooth or Wi‑Fi to connect PocketPad?",
   "<strong>Bluetooth HID</strong> is fastest to set up — pair once, no PC install, works on Mac/Linux/TV. <strong>Wi‑Fi + Companion</strong> is best on Windows when you want auto-discovery, a pairing code for Universal layouts, the lowest jitter, and multiple phones at once.",

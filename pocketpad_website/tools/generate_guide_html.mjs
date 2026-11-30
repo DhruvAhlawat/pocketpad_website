@@ -67,7 +67,7 @@ const howToSchema = {
         { "@type": "HowToStep", position: 2, name: "Firewall", text: "Allow PocketPad Companion on private networks in Windows Firewall." },
         { "@type": "HowToStep", position: 3, name: "Same Wi-Fi", text: "Connect phone and PC to the same LAN." },
         { "@type": "HowToStep", position: 4, name: "Connect", text: "Open Companion, then in PocketPad tap Connect and select your PC." },
-        { "@type": "HowToStep", position: 5, name: "Pairing code", text: "For Universal keyboard/mouse layouts, enter the 6-digit code from Companion Settings." },
+        { "@type": "HowToStep", position: 5, name: "Pairing code", text: "No code is needed by default. If you turn on the pairing code in Companion, enter it on your phone when asked." },
       ],
     },
   ],
@@ -91,7 +91,7 @@ const howToSeo = `
           <li>Allow private network access in Windows Firewall.</li>
           <li>Same Wi‑Fi for phone and PC.</li>
           <li>Open Companion; in PocketPad tap Connect → Wi‑Fi → your PC.</li>
-          <li>For Universal layouts, enter the 6-digit code from Companion Settings.</li>
+          <li>No code is needed by default. If you turn on the pairing code in Companion, enter it on your phone when asked.</li>
         </ol>
         <p><a href="./faq.html">FAQ</a> · <a href="./index.html">Overview</a> · <a href="${pocketpadPlayStoreUrl}">Google Play</a></p>`;
 

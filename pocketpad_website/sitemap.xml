@@ -3,7 +3,7 @@
   <!-- i18n:overview -->
   <url>
     <loc>https://pocketpad.datronapps.com/apps/pocketpad/index.html</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
       <xhtml:link rel="alternate" hreflang="en" href="https://pocketpad.datronapps.com/apps/pocketpad/index.html" />
@@ -26,7 +26,7 @@
   </url>
   <url>
     <loc>https://pocketpad.datronapps.com/ja/</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
       <xhtml:link rel="alternate" hreflang="en" href="https://pocketpad.datronapps.com/apps/pocketpad/index.html" />
@@ -49,7 +49,7 @@
   </url>
   <url>
     <loc>https://pocketpad.datronapps.com/ko/</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
       <xhtml:link rel="alternate" hreflang="en" href="https://pocketpad.datronapps.com/apps/pocketpad/index.html" />
@@ -72,7 +72,7 @@
   </url>
   <url>
     <loc>https://pocketpad.datronapps.com/zh-hans/</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
       <xhtml:link rel="alternate" hreflang="en" href="https://pocketpad.datronapps.com/apps/pocketpad/index.html" />
@@ -95,7 +95,7 @@
   </url>
   <url>
     <loc>https://pocketpad.datronapps.com/zh-hant/</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
       <xhtml:link rel="alternate" hreflang="en" href="https://pocketpad.datronapps.com/apps/pocketpad/index.html" />
@@ -118,7 +118,7 @@
   </url>
   <url>
     <loc>https://pocketpad.datronapps.com/ru/</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
       <xhtml:link rel="alternate" hreflang="en" href="https://pocketpad.datronapps.com/apps/pocketpad/index.html" />
@@ -141,7 +141,7 @@
   </url>
   <url>
     <loc>https://pocketpad.datronapps.com/fr/</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
       <xhtml:link rel="alternate" hreflang="en" href="https://pocketpad.datronapps.com/apps/pocketpad/index.html" />
@@ -164,7 +164,7 @@
   </url>
   <url>
     <loc>https://pocketpad.datronapps.com/es/</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
       <xhtml:link rel="alternate" hreflang="en" href="https://pocketpad.datronapps.com/apps/pocketpad/index.html" />
@@ -187,7 +187,7 @@
   </url>
   <url>
     <loc>https://pocketpad.datronapps.com/pt-br/</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
       <xhtml:link rel="alternate" hreflang="en" href="https://pocketpad.datronapps.com/apps/pocketpad/index.html" />
@@ -210,7 +210,7 @@
   </url>
   <url>
     <loc>https://pocketpad.datronapps.com/id/</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
       <xhtml:link rel="alternate" hreflang="en" href="https://pocketpad.datronapps.com/apps/pocketpad/index.html" />
@@ -233,7 +233,7 @@
   </url>
   <url>
     <loc>https://pocketpad.datronapps.com/vi/</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
       <xhtml:link rel="alternate" hreflang="en" href="https://pocketpad.datronapps.com/apps/pocketpad/index.html" />
@@ -256,7 +256,7 @@
   </url>
   <url>
     <loc>https://pocketpad.datronapps.com/th/</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
       <xhtml:link rel="alternate" hreflang="en" href="https://pocketpad.datronapps.com/apps/pocketpad/index.html" />
@@ -279,7 +279,7 @@
   </url>
   <url>
     <loc>https://pocketpad.datronapps.com/de/</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
       <xhtml:link rel="alternate" hreflang="en" href="https://pocketpad.datronapps.com/apps/pocketpad/index.html" />
@@ -302,7 +302,7 @@
   </url>
   <url>
     <loc>https://pocketpad.datronapps.com/tr/</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
       <xhtml:link rel="alternate" hreflang="en" href="https://pocketpad.datronapps.com/apps/pocketpad/index.html" />
@@ -325,7 +325,7 @@
   </url>
   <url>
     <loc>https://pocketpad.datronapps.com/hi/</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
       <xhtml:link rel="alternate" hreflang="en" href="https://pocketpad.datronapps.com/apps/pocketpad/index.html" />
@@ -348,7 +348,7 @@
   </url>
   <url>
     <loc>https://pocketpad.datronapps.com/ar/</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
       <xhtml:link rel="alternate" hreflang="en" href="https://pocketpad.datronapps.com/apps/pocketpad/index.html" />
@@ -373,7 +373,7 @@
   <!-- i18n:howto -->
   <url>
     <loc>https://pocketpad.datronapps.com/apps/pocketpad/how-to.html</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
       <xhtml:link rel="alternate" hreflang="en" href="https://pocketpad.datronapps.com/apps/pocketpad/how-to.html" />
@@ -396,7 +396,7 @@
   </url>
   <url>
     <loc>https://pocketpad.datronapps.com/ja/how-to.html</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
       <xhtml:link rel="alternate" hreflang="en" href="https://pocketpad.datronapps.com/apps/pocketpad/how-to.html" />
@@ -419,7 +419,7 @@
   </url>
   <url>
     <loc>https://pocketpad.datronapps.com/ko/how-to.html</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
       <xhtml:link rel="alternate" hreflang="en" href="https://pocketpad.datronapps.com/apps/pocketpad/how-to.html" />
@@ -442,7 +442,7 @@
   </url>
   <url>
     <loc>https://pocketpad.datronapps.com/zh-hans/how-to.html</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
       <xhtml:link rel="alternate" hreflang="en" href="https://pocketpad.datronapps.com/apps/pocketpad/how-to.html" />
@@ -465,7 +465,7 @@
   </url>
   <url>
     <loc>https://pocketpad.datronapps.com/zh-hant/how-to.html</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
       <xhtml:link rel="alternate" hreflang="en" href="https://pocketpad.datronapps.com/apps/pocketpad/how-to.html" />
@@ -488,7 +488,7 @@
   </url>
   <url>
     <loc>https://pocketpad.datronapps.com/ru/how-to.html</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
       <xhtml:link rel="alternate" hreflang="en" href="https://pocketpad.datronapps.com/apps/pocketpad/how-to.html" />
@@ -511,7 +511,7 @@
   </url>
   <url>
     <loc>https://pocketpad.datronapps.com/fr/how-to.html</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
       <xhtml:link rel="alternate" hreflang="en" href="https://pocketpad.datronapps.com/apps/pocketpad/how-to.html" />
@@ -534,7 +534,7 @@
   </url>
   <url>
     <loc>https://pocketpad.datronapps.com/es/how-to.html</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
       <xhtml:link rel="alternate" hreflang="en" href="https://pocketpad.datronapps.com/apps/pocketpad/how-to.html" />
@@ -557,7 +557,7 @@
   </url>
   <url>
     <loc>https://pocketpad.datronapps.com/pt-br/how-to.html</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
       <xhtml:link rel="alternate" hreflang="en" href="https://pocketpad.datronapps.com/apps/pocketpad/how-to.html" />
@@ -580,7 +580,7 @@
   </url>
   <url>
     <loc>https://pocketpad.datronapps.com/id/how-to.html</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
       <xhtml:link rel="alternate" hreflang="en" href="https://pocketpad.datronapps.com/apps/pocketpad/how-to.html" />
@@ -603,7 +603,7 @@
   </url>
   <url>
     <loc>https://pocketpad.datronapps.com/vi/how-to.html</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
       <xhtml:link rel="alternate" hreflang="en" href="https://pocketpad.datronapps.com/apps/pocketpad/how-to.html" />
@@ -626,7 +626,7 @@
   </url>
   <url>
     <loc>https://pocketpad.datronapps.com/th/how-to.html</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
       <xhtml:link rel="alternate" hreflang="en" href="https://pocketpad.datronapps.com/apps/pocketpad/how-to.html" />
@@ -649,7 +649,7 @@
   </url>
   <url>
     <loc>https://pocketpad.datronapps.com/de/how-to.html</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
       <xhtml:link rel="alternate" hreflang="en" href="https://pocketpad.datronapps.com/apps/pocketpad/how-to.html" />
@@ -672,7 +672,7 @@
   </url>
   <url>
     <loc>https://pocketpad.datronapps.com/tr/how-to.html</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
       <xhtml:link rel="alternate" hreflang="en" href="https://pocketpad.datronapps.com/apps/pocketpad/how-to.html" />
@@ -695,7 +695,7 @@
   </url>
   <url>
     <loc>https://pocketpad.datronapps.com/hi/how-to.html</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
       <xhtml:link rel="alternate" hreflang="en" href="https://pocketpad.datronapps.com/apps/pocketpad/how-to.html" />
@@ -718,7 +718,7 @@
   </url>
   <url>
     <loc>https://pocketpad.datronapps.com/ar/how-to.html</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
       <xhtml:link rel="alternate" hreflang="en" href="https://pocketpad.datronapps.com/apps/pocketpad/how-to.html" />
@@ -743,7 +743,7 @@
   <!-- i18n:faq -->
   <url>
     <loc>https://pocketpad.datronapps.com/apps/pocketpad/faq.html</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
       <xhtml:link rel="alternate" hreflang="en" href="https://pocketpad.datronapps.com/apps/pocketpad/faq.html" />
@@ -766,7 +766,7 @@
   </url>
   <url>
     <loc>https://pocketpad.datronapps.com/ja/faq.html</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
       <xhtml:link rel="alternate" hreflang="en" href="https://pocketpad.datronapps.com/apps/pocketpad/faq.html" />
@@ -789,7 +789,7 @@
   </url>
   <url>
     <loc>https://pocketpad.datronapps.com/ko/faq.html</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
       <xhtml:link rel="alternate" hreflang="en" href="https://pocketpad.datronapps.com/apps/pocketpad/faq.html" />
@@ -812,7 +812,7 @@
   </url>
   <url>
     <loc>https://pocketpad.datronapps.com/zh-hans/faq.html</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
       <xhtml:link rel="alternate" hreflang="en" href="https://pocketpad.datronapps.com/apps/pocketpad/faq.html" />
@@ -835,7 +835,7 @@
   </url>
   <url>
     <loc>https://pocketpad.datronapps.com/zh-hant/faq.html</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
       <xhtml:link rel="alternate" hreflang="en" href="https://pocketpad.datronapps.com/apps/pocketpad/faq.html" />
@@ -858,7 +858,7 @@
   </url>
   <url>
     <loc>https://pocketpad.datronapps.com/ru/faq.html</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
       <xhtml:link rel="alternate" hreflang="en" href="https://pocketpad.datronapps.com/apps/pocketpad/faq.html" />
@@ -881,7 +881,7 @@
   </url>
   <url>
     <loc>https://pocketpad.datronapps.com/fr/faq.html</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
       <xhtml:link rel="alternate" hreflang="en" href="https://pocketpad.datronapps.com/apps/pocketpad/faq.html" />
@@ -904,7 +904,7 @@
   </url>
   <url>
     <loc>https://pocketpad.datronapps.com/es/faq.html</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
       <xhtml:link rel="alternate" hreflang="en" href="https://pocketpad.datronapps.com/apps/pocketpad/faq.html" />
@@ -927,7 +927,7 @@
   </url>
   <url>
     <loc>https://pocketpad.datronapps.com/pt-br/faq.html</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
       <xhtml:link rel="alternate" hreflang="en" href="https://pocketpad.datronapps.com/apps/pocketpad/faq.html" />
@@ -950,7 +950,7 @@
   </url>
   <url>
     <loc>https://pocketpad.datronapps.com/id/faq.html</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
       <xhtml:link rel="alternate" hreflang="en" href="https://pocketpad.datronapps.com/apps/pocketpad/faq.html" />
@@ -973,7 +973,7 @@
   </url>
   <url>
     <loc>https://pocketpad.datronapps.com/vi/faq.html</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
       <xhtml:link rel="alternate" hreflang="en" href="https://pocketpad.datronapps.com/apps/pocketpad/faq.html" />
@@ -996,7 +996,7 @@
   </url>
   <url>
     <loc>https://pocketpad.datronapps.com/th/faq.html</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
       <xhtml:link rel="alternate" hreflang="en" href="https://pocketpad.datronapps.com/apps/pocketpad/faq.html" />
@@ -1019,7 +1019,7 @@
   </url>
   <url>
     <loc>https://pocketpad.datronapps.com/de/faq.html</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
       <xhtml:link rel="alternate" hreflang="en" href="https://pocketpad.datronapps.com/apps/pocketpad/faq.html" />
@@ -1042,7 +1042,7 @@
   </url>
   <url>
     <loc>https://pocketpad.datronapps.com/tr/faq.html</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
       <xhtml:link rel="alternate" hreflang="en" href="https://pocketpad.datronapps.com/apps/pocketpad/faq.html" />
@@ -1065,7 +1065,7 @@
   </url>
   <url>
     <loc>https://pocketpad.datronapps.com/hi/faq.html</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
       <xhtml:link rel="alternate" hreflang="en" href="https://pocketpad.datronapps.com/apps/pocketpad/faq.html" />
@@ -1088,7 +1088,7 @@
   </url>
   <url>
     <loc>https://pocketpad.datronapps.com/ar/faq.html</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
       <xhtml:link rel="alternate" hreflang="en" href="https://pocketpad.datronapps.com/apps/pocketpad/faq.html" />
@@ -1853,7 +1853,7 @@
   <!-- i18n:whatsnew -->
   <url>
     <loc>https://pocketpad.datronapps.com/apps/pocketpad/whats-new.html</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
       <xhtml:link rel="alternate" hreflang="en" href="https://pocketpad.datronapps.com/apps/pocketpad/whats-new.html" />
@@ -1876,7 +1876,7 @@
   </url>
   <url>
     <loc>https://pocketpad.datronapps.com/ja/whats-new.html</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
       <xhtml:link rel="alternate" hreflang="en" href="https://pocketpad.datronapps.com/apps/pocketpad/whats-new.html" />
@@ -1899,7 +1899,7 @@
   </url>
   <url>
     <loc>https://pocketpad.datronapps.com/ko/whats-new.html</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
       <xhtml:link rel="alternate" hreflang="en" href="https://pocketpad.datronapps.com/apps/pocketpad/whats-new.html" />
@@ -1922,7 +1922,7 @@
   </url>
   <url>
     <loc>https://pocketpad.datronapps.com/zh-hans/whats-new.html</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
       <xhtml:link rel="alternate" hreflang="en" href="https://pocketpad.datronapps.com/apps/pocketpad/whats-new.html" />
@@ -1945,7 +1945,7 @@
   </url>
   <url>
     <loc>https://pocketpad.datronapps.com/zh-hant/whats-new.html</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
       <xhtml:link rel="alternate" hreflang="en" href="https://pocketpad.datronapps.com/apps/pocketpad/whats-new.html" />
@@ -1968,7 +1968,7 @@
   </url>
   <url>
     <loc>https://pocketpad.datronapps.com/ru/whats-new.html</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
       <xhtml:link rel="alternate" hreflang="en" href="https://pocketpad.datronapps.com/apps/pocketpad/whats-new.html" />
@@ -1991,7 +1991,7 @@
   </url>
   <url>
     <loc>https://pocketpad.datronapps.com/fr/whats-new.html</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
       <xhtml:link rel="alternate" hreflang="en" href="https://pocketpad.datronapps.com/apps/pocketpad/whats-new.html" />
@@ -2014,7 +2014,7 @@
   </url>
   <url>
     <loc>https://pocketpad.datronapps.com/es/whats-new.html</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
       <xhtml:link rel="alternate" hreflang="en" href="https://pocketpad.datronapps.com/apps/pocketpad/whats-new.html" />
@@ -2037,7 +2037,7 @@
   </url>
   <url>
     <loc>https://pocketpad.datronapps.com/pt-br/whats-new.html</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
       <xhtml:link rel="alternate" hreflang="en" href="https://pocketpad.datronapps.com/apps/pocketpad/whats-new.html" />
@@ -2060,7 +2060,7 @@
   </url>
   <url>
     <loc>https://pocketpad.datronapps.com/id/whats-new.html</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
       <xhtml:link rel="alternate" hreflang="en" href="https://pocketpad.datronapps.com/apps/pocketpad/whats-new.html" />
@@ -2083,7 +2083,7 @@
   </url>
   <url>
     <loc>https://pocketpad.datronapps.com/vi/whats-new.html</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
       <xhtml:link rel="alternate" hreflang="en" href="https://pocketpad.datronapps.com/apps/pocketpad/whats-new.html" />
@@ -2106,7 +2106,7 @@
   </url>
   <url>
     <loc>https://pocketpad.datronapps.com/th/whats-new.html</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
       <xhtml:link rel="alternate" hreflang="en" href="https://pocketpad.datronapps.com/apps/pocketpad/whats-new.html" />
@@ -2129,7 +2129,7 @@
   </url>
   <url>
     <loc>https://pocketpad.datronapps.com/de/whats-new.html</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
       <xhtml:link rel="alternate" hreflang="en" href="https://pocketpad.datronapps.com/apps/pocketpad/whats-new.html" />
@@ -2152,7 +2152,7 @@
   </url>
   <url>
     <loc>https://pocketpad.datronapps.com/tr/whats-new.html</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
       <xhtml:link rel="alternate" hreflang="en" href="https://pocketpad.datronapps.com/apps/pocketpad/whats-new.html" />
@@ -2175,7 +2175,7 @@
   </url>
   <url>
     <loc>https://pocketpad.datronapps.com/hi/whats-new.html</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
       <xhtml:link rel="alternate" hreflang="en" href="https://pocketpad.datronapps.com/apps/pocketpad/whats-new.html" />
@@ -2198,7 +2198,7 @@
   </url>
   <url>
     <loc>https://pocketpad.datronapps.com/ar/whats-new.html</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
       <xhtml:link rel="alternate" hreflang="en" href="https://pocketpad.datronapps.com/apps/pocketpad/whats-new.html" />
