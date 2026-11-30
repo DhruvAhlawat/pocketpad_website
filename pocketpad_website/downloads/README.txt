@@ -1,7 +1,7 @@
-PocketPad Companion — published files (synced from game_controller\dist\ via sync_pocketpad_website_downloads.ps1)
+PocketPad Companion: published files (synced from game_controller\dist\ via sync_pocketpad_website_downloads.ps1)
 
-Generated (UTC): 2026-09-26T12:52:01Z
-Current version: 2.4.1
+Generated (UTC): 2026-11-30T18:18:02Z
+Current version: 2.5.0
 
 Stable "always latest" URLs (preferred for website buttons / bookmarks):
   https://pocketpad.datronapps.com/downloads/latest/PocketPad-PC-Setup.exe
@@ -9,16 +9,16 @@ Stable "always latest" URLs (preferred for website buttons / bookmarks):
 
 Versioned copies (checksums below) also live under /downloads/. Older PocketPad-PC-* installers are deleted on each sync.
 
-File: PocketPad-PC-2.4.1-Setup.exe
+File: PocketPad-PC-2.5.0-Setup.exe
 SHA-256:
-  d40422111c2b39bbf5c1115672323be45a54910ebca9fcd5e3241e137e60ff61
+  70bccd2969fc211ba6456f097829a4dff2488c13af2da5ff3075aaf711fa12a2
 
   Graphical installer (Inno Setup). Windows 10 / 11 x64. Approve UAC when prompted.
   Allow PocketPad Companion on private networks in Windows Firewall when asked.
 
-File: PocketPad-PC-2.4.1-Windows-x64.zip
+File: PocketPad-PC-2.5.0-Windows-x64.zip
 SHA-256:
-  dc538732ae934d3bb8775b0f98e17436396cba7ac8a0e01da546755a52748972
+  0169898c38cd4387010295593d20ba6ddf79b2657ae41b0e1edc2a29fb5de582
 
   Portable: extract anywhere, run pc_companion_ui.exe.
   ViGEmBus: run the installer under drivers\ if you need the virtual Xbox controller in joy.cpl.

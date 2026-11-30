@@ -81,9 +81,9 @@ export const PocketPadFaqEntries = [
     id: "connect-wifi",
     question: "How do I connect PocketPad over Wi‑Fi with Companion?",
     answer_html:
-      "1) Install PocketPad Companion on Windows (installer EXE from the overview page). 2) Allow private network access in Windows Firewall. 3) Put phone and PC on the same Wi‑Fi. 4) Open Companion, then in PocketPad tap <strong>Connect</strong> and choose your PC. 5) For Universal keyboard/mouse, enter the 6-digit code from Companion Settings.",
+      "1) Install PocketPad Companion on Windows (installer EXE from the overview page). 2) Allow private network access in Windows Firewall. 3) Put phone and PC on the same Wi‑Fi. 4) Open Companion, then in PocketPad tap <strong>Connect</strong> and choose your PC. 5) No code is needed by default. If you turn on the pairing code in Companion, enter it on your phone when asked.",
     answer:
-      "Install Companion on Windows, allow firewall, same Wi-Fi, connect from the app; enter the 6-digit code for Universal keyboard/mouse layouts.",
+      "Install Companion on Windows, allow firewall, same Wi-Fi, connect from the app. No code is needed unless you turn one on in Companion.",
   },
   {
     id: "steam",
