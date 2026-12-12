@@ -95,7 +95,7 @@ export const PocketPadPrivacyContent = {
     {
       title: "Advertising",
       paragraphs_html: [
-        "Non‑Pro users may see banner ads on home screens and full-screen ads during long play sessions. " +
+        "Non‑Pro users may see banner ads on menu screens and on mouse and keyboard, Universal and remote layouts, and a video ad only when they choose to watch one for more gamepad time. " +
           "AdMob may use an advertising identifier and collect data for ad delivery and measurement as described in <a href=\"https://policies.google.com/privacy\" rel=\"noopener noreferrer\">Google’s privacy policy</a>. " +
           "This is separate from optional usage analytics above.",
         "EU users are shown a consent form (Google UMP) before personalized ads when required by law.",
