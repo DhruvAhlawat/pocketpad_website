@@ -98,7 +98,7 @@ export const PocketPadPrivacyContent = {
         "Non‑Pro users may see banner ads on menu screens and on mouse and keyboard, Universal and remote layouts, and a video ad only when they choose to watch one for more gamepad time. " +
           "AdMob may use an advertising identifier and collect data for ad delivery and measurement as described in <a href=\"https://policies.google.com/privacy\" rel=\"noopener noreferrer\">Google’s privacy policy</a>. " +
           "This is separate from optional usage analytics above.",
-        "EU users are shown a consent form (Google UMP) before personalized ads when required by law.",
+        "On first launch, PocketPad asks for your birth year. Only an age group (under 13, 13–15, or 16 and over) is saved on your device; the year itself is never stored or sent. Users under 13 see only non-personalized, child-appropriate ads, and users under 16 in the EEA, UK and Switzerland see only non-personalized ads. Other users in those regions are shown a consent form (Google UMP) before personalized ads. If analytics is on, the age group is included in anonymous usage analytics.",
         "Purchasing PocketPad Pro removes all in-app advertisements.",
       ],
     },
