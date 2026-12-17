@@ -1,64 +1,71 @@
 import React from 'react';
-import { Composition, Folder, Still } from 'remotion';
-import { Act1 } from './acts/Act1';
-import { Act2 } from './acts/Act2';
-import { C, U } from './brand/tokens';
-import { Film, FilmProps } from './Film';
-import { FilmSub, subMetadata } from './FilmSub';
+import { Composition, Folder } from 'remotion';
+import { C } from './brand/tokens';
+import { Ad } from './ad/Ad';
+import { BADGE_H, Badges, badgesWidth } from './ad/Badges';
+import { CutId, CUTS as AD_CUTS, total } from './ad/time';
+import { CUTS, VERSIONS } from './cuts';
+import { ACTS, Cut, Film, FilmProps } from './Film';
+import { FilmSub, FilmSubProps, subMetadata } from './FilmSub';
 import { Audit } from './lib/Audit';
 import { FontGate } from './lib/FontGate';
-import { BrandAvatar, BrandHeader, BrandLockup, BrandMark, MarkSizes, MarkStill } from './Stills';
-import { ACT, FPS, H, TOTAL, W } from './timeline';
+import { ACT, FPS, H, HookId, TOTAL, W } from './timeline';
+
+const ASPECTS = [
+  { id: '16x9', w: W, h: H },
+  { id: '9x16', w: H, h: W },
+];
 
 // An act on its own, font-gated like the film, so it can be iterated without scrubbing the film.
 // Composition ActN is the Nth entry of ACT (scripts/layout-audit.sh relies on that order).
-const solo = (Act: React.FC) => {
-  const Solo: React.FC<FilmProps> = ({ audit = false, safe }) => (
+const solo = (Act: React.FC<{ variant?: HookId }>) => {
+  const Solo: React.FC<FilmProps> = ({ hook = 'friends', audit = false, safe }) => (
     <FontGate>
-      <div style={{ position: 'absolute', inset: 0, background: C.paper }}>
-        <Act />
+      <div style={{ position: 'absolute', inset: 0, background: C.stage }}>
+        <Act variant={hook} />
         {audit && <Audit safe={safe} />}
       </div>
     </FontGate>
   );
   return Solo;
 };
-const Act1Solo = solo(Act1);
-const Act2Solo = solo(Act2);
 
 export const RemotionRoot: React.FC = () => (
   <>
-    {/* The film. Render with scripts/render.sh (muted picture + ffmpeg mux + sync check). */}
-    <Composition id="Film" component={Film} durationInFrames={TOTAL} fps={FPS} width={W} height={H} defaultProps={{ audit: false } as FilmProps} />
-    {/* The film as sub-frames for the motion-blurred master (render.sh --blur passes out/samples.json). */}
-    <Composition
-      id="FilmSub"
-      component={FilmSub}
-      durationInFrames={TOTAL}
-      fps={FPS}
-      width={W}
-      height={H}
-      defaultProps={{ groups: [] as number[] }}
-      calculateMetadata={subMetadata}
-    />
+    {/* The 16:9 master with the default hook ("friends"), as the cinetic scripts expect. */}
+    <Composition id="Film" component={Film} durationInFrames={TOTAL} fps={FPS} width={W} height={H} defaultProps={{ audit: false, hook: 'friends' } as FilmProps} />
+    <Composition id="Film9x16" component={Film} durationInFrames={TOTAL} fps={FPS} width={H} height={W} defaultProps={{ audit: false, hook: 'friends' } as FilmProps} />
+    <Composition id="FilmSub" component={FilmSub} durationInFrames={TOTAL} fps={FPS} width={W} height={H} defaultProps={{ groups: [] as number[], hook: 'friends' } as FilmSubProps} calculateMetadata={subMetadata} />
+    <Composition id="Film9x16Sub" component={FilmSub} durationInFrames={TOTAL} fps={FPS} width={H} height={W} defaultProps={{ groups: [] as number[], hook: 'friends' } as FilmSubProps} calculateMetadata={subMetadata} />
+
+    {/* Every version in both aspects: Reel-16x9-race, Reel-9x16-quick, ... (src/cuts.ts) */}
+    <Folder name="Reels">
+      {ASPECTS.flatMap((a) =>
+        VERSIONS.map((v) => (
+          <Composition key={`${a.id}-${v.id}`} id={`Reel-${a.id}-${v.id}`} component={Cut} durationInFrames={CUTS[v.cut].total} fps={FPS} width={a.w} height={a.h} defaultProps={{ cut: v.cut, hook: v.hook, audio: v.audio }} />
+        )),
+      )}
+    </Folder>
+
+    {/* The "face buttons" ad (src/ad): Ad-16x9-ad, Ad-9x16-short, ... */}
+    <Folder name="Ad">
+      {ASPECTS.flatMap((a) =>
+        (Object.keys(AD_CUTS) as CutId[]).map((c) => <Composition key={`${a.id}-${c}`} id={`Ad-${a.id}-${c}`} component={Ad} durationInFrames={total(c)} fps={FPS} width={a.w} height={a.h} defaultProps={{ cut: c }} />),
+      )}
+    </Folder>
+
+    {/* The store badges on a transparent frame (tools/reels pastes them). */}
+    <Composition id="StoreBadges" component={Badges} durationInFrames={1} fps={FPS} width={badgesWidth()} height={BADGE_H} />
 
     <Folder name="Acts">
-      <Composition id="Act1" component={Act1Solo} durationInFrames={ACT.statement.dur} fps={FPS} width={W} height={H} defaultProps={{ audit: false } as FilmProps} />
-      <Composition id="Act2" component={Act2Solo} durationInFrames={ACT.mark.dur} fps={FPS} width={W} height={H} defaultProps={{ audit: false } as FilmProps} />
+      {ACTS.map(({ key, C: Act }, i) => (
+        <Composition key={key} id={`Act${i + 1}`} component={solo(Act)} durationInFrames={ACT[key].dur} fps={FPS} width={W} height={H} defaultProps={{ audit: false } as FilmProps} />
+      ))}
     </Folder>
-
-    <Folder name="Stills">
-      <Still id="Mark16" component={MarkStill} width={16} height={16} defaultProps={{ size: 16, surface: 'paper' as const }} />
-      <Still id="MarkLarge" component={MarkStill} width={W} height={H} defaultProps={{ size: 640 * U, surface: 'paper' as const }} />
-      <Still id="MarkSizes" component={MarkSizes} width={W} height={H} />
-    </Folder>
-
-    {/* The brand as files, for a brand the film invented: bash scripts/brand-kit.sh renders these. */}
-    <Folder name="Brand">
-      <Still id="BrandMark" component={BrandMark} defaultProps={{ size: 1024, ground: 'light' as const }} calculateMetadata={({ props }) => ({ width: props.size, height: props.size })} />
-      <Still id="BrandLockup" component={BrandLockup} width={2400} height={800} defaultProps={{ ground: 'light' as const }} />
-      <Still id="BrandAvatar" component={BrandAvatar} width={400} height={400} defaultProps={{ ground: 'light' as const }} />
-      <Still id="BrandHeader" component={BrandHeader} width={1500} height={500} defaultProps={{ ground: 'light' as const }} />
+    <Folder name="Acts9x16">
+      {ACTS.map(({ key, C: Act }, i) => (
+        <Composition key={key} id={`Tall${i + 1}`} component={solo(Act)} durationInFrames={ACT[key].dur} fps={FPS} width={H} height={W} defaultProps={{ audit: false } as FilmProps} />
+      ))}
     </Folder>
   </>
 );

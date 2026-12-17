@@ -1,0 +1,14 @@
+/* Roboto (Apache 2.0), copied from the Flutter SDK's material_fonts. Used only to patch app UI
+   text the widget test could not render (the app itself draws in Roboto on Android). */
+@font-face {
+  font-family: 'Roboto Reel';
+  font-style: normal;
+  font-weight: 500;
+  src: url(./roboto-medium.ttf) format('truetype');
+}
+@font-face {
+  font-family: 'Roboto Reel';
+  font-style: normal;
+  font-weight: 700;
+  src: url(./roboto-bold.ttf) format('truetype');
+}

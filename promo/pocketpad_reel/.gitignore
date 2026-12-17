@@ -1,4 +1,7 @@
-node_modules/
+node_modules
+out
+public/footage/*.mp4
+bin
 out/*
 !out/cues.json
 public/audio/*.wav

@@ -9,15 +9,15 @@ import { Film } from './Film';
 // scripts/measure-speed.py via --props=out/samples.json. Discrete state in the acts must use
 // fd(frame) so all samples of one output frame agree. `shutters` (optional) shortens the shutter
 // on frames too fast for their samples.
-export type FilmSubProps = { groups: number[]; shutters?: number[] };
+export type FilmSubProps = { groups: number[]; shutters?: number[]; hook?: import('./timeline').HookId };
 
-export const FilmSub: React.FC<FilmSubProps> = ({ groups, shutters }) => {
+export const FilmSub: React.FC<FilmSubProps> = ({ groups, shutters, hook }) => {
   const j = useCurrentFrame();
   const subs = useMemo(() => subframes(groups, shutters), [groups, shutters]);
   const s = subs[Math.min(j, subs.length - 1)];
   return (
     <Freeze frame={s.t}>
-      <Film />
+      <Film hook={hook} />
     </Freeze>
   );
 };

@@ -1,0 +1,126 @@
+<en-US>
+• New: PocketPad Pro, an optional one-time purchase with no ads, unlimited gamepad play and the Golden Trim and Chrome Steel skins
+• The free version now shows banner ads on some screens
+• Gamepad layouts come with free play time, and a few free minutes again when you return after a while; a short ad adds more
+• Keyboard, mouse and remote layouts have no time limit
+• A one-time question asks for your birth year
+</en-US>
+<ar>
+• جديد: PocketPad Pro، عملية شراء اختيارية لمرة واحدة: بلا إعلانات ولعب غير محدود بيد التحكم ومظهرا Golden Trim وChrome Steel
+• تعرض النسخة المجانية الآن إعلانات بانر في بعض الشاشات
+• تخطيطات يد التحكم تأتي مع وقت لعب مجاني وبضع دقائق إضافية عند عودتك بعد فترة، وإعلان قصير يضيف المزيد
+• تخطيطات لوحة المفاتيح والماوس والريموت بلا حد زمني
+• سؤال لمرة واحدة عن سنة ميلادك
+</ar>
+<de>
+• Neu: PocketPad Pro, ein optionaler Einmalkauf: keine Werbung, unbegrenzt mit dem Gamepad spielen und die Skins Golden Trim und Chrome Steel
+• Die kostenlose Version zeigt jetzt auf einigen Bildschirmen Werbebanner
+• Gamepad-Layouts haben kostenlose Spielzeit und wieder ein paar Minuten, wenn du später zurückkommst; eine kurze Werbung bringt mehr
+• Tastatur-, Maus- und Fernbedienungs-Layouts haben kein Zeitlimit
+• Einmalige Frage nach deinem Geburtsjahr
+</de>
+<es-419>
+• Nuevo: PocketPad Pro, una compra única y opcional: sin anuncios, juego ilimitado con el gamepad y los skins Golden Trim y Chrome Steel
+• La versión gratis ahora muestra banners en algunas pantallas
+• Los diseños de gamepad incluyen tiempo gratis, y unos minutos más cuando vuelves después de un rato; un anuncio corto suma más
+• Los diseños de teclado, mouse y control remoto no tienen límite de tiempo
+• Una única pregunta sobre tu año de nacimiento
+</es-419>
+<es-ES>
+• Nuevo: PocketPad Pro, una compra única y opcional: sin anuncios, juego ilimitado con el mando y los skins Golden Trim y Chrome Steel
+• La versión gratuita ahora muestra banners en algunas pantallas
+• Los diseños de mando incluyen tiempo gratis, y unos minutos más cuando vuelves pasado un rato; un anuncio corto añade más
+• Los diseños de teclado, ratón y mando a distancia no tienen límite de tiempo
+• Una única pregunta sobre tu año de nacimiento
+</es-ES>
+<fr-FR>
+• Nouveau : PocketPad Pro, un achat unique et facultatif : sans pub, jeu illimité à la manette et les skins Golden Trim et Chrome Steel
+• La version gratuite affiche désormais des bannières sur certains écrans
+• Les dispositions manette incluent du temps gratuit, et quelques minutes de plus quand vous revenez plus tard ; une courte pub en ajoute
+• Les dispositions clavier, souris et télécommande restent sans limite de temps
+• Une question unique sur votre année de naissance
+</fr-FR>
+<hi-IN>
+• नया: PocketPad Pro, एक बार की वैकल्पिक खरीदारी: कोई विज्ञापन नहीं, अनलिमिटेड गेमपैड प्ले और Golden Trim व Chrome Steel स्किन
+• मुफ़्त वर्शन में अब कुछ स्क्रीन पर बैनर विज्ञापन दिखते हैं
+• गेमपैड लेआउट में मुफ़्त समय मिलता है, और कुछ देर बाद लौटने पर फिर कुछ मुफ़्त मिनट; छोटा विज्ञापन देखने पर और समय
+• कीबोर्ड, माउस और रिमोट लेआउट में समय की कोई सीमा नहीं
+• एक बार आपके जन्म का साल पूछा जाएगा
+</hi-IN>
+<id>
+• Baru: PocketPad Pro, pembelian sekali bayar yang opsional: tanpa iklan, main gamepad tanpa batas, serta skin Golden Trim dan Chrome Steel
+• Versi gratis kini menampilkan iklan banner di beberapa layar
+• Tata letak gamepad mendapat waktu main gratis, plus beberapa menit lagi saat kamu kembali nanti; iklan singkat menambah waktunya
+• Tata letak keyboard, mouse, dan remote tanpa batas waktu
+• Pertanyaan satu kali tentang tahun lahirmu
+</id>
+<it-IT>
+• Novità: PocketPad Pro, un acquisto unico e facoltativo: niente pubblicità, gioco illimitato con il gamepad e le skin Golden Trim e Chrome Steel
+• La versione gratuita ora mostra banner pubblicitari in alcune schermate
+• I layout gamepad includono tempo gratuito, e qualche altro minuto quando torni più tardi; un breve annuncio ne aggiunge
+• I layout tastiera, mouse e telecomando non hanno limiti di tempo
+• Una sola domanda sul tuo anno di nascita
+</it-IT>
+<ja-JP>
+• 新登場：PocketPad Pro（任意の買い切り）。広告なし、ゲームパッドが無制限、Golden Trim と Chrome Steel のスキン付き
+• 無料版では一部の画面にバナー広告が表示されます
+• ゲームパッドのレイアウトには無料プレイ時間があり、しばらくしてから開くとまた数分遊べます。短い広告で追加もできます
+• キーボード、マウス、リモコンのレイアウトは時間制限なし
+• 生まれた年を一度だけお聞きします
+</ja-JP>
+<ko-KR>
+• 신규: PocketPad Pro(선택형 1회 구매). 광고 없음, 게임패드 무제한 플레이, Golden Trim 및 Chrome Steel 스킨 제공
+• 무료 버전은 이제 일부 화면에 배너 광고가 표시됩니다
+• 게임패드 레이아웃에는 무료 플레이 시간이 있고, 시간이 지나 다시 열면 몇 분이 또 주어집니다. 짧은 광고를 보면 더 추가됩니다
+• 키보드, 마우스, 리모컨 레이아웃은 시간 제한이 없습니다
+• 출생 연도를 한 번만 물어봅니다
+</ko-KR>
+<pt-BR>
+• Novo: PocketPad Pro, uma compra única e opcional: sem anúncios, jogo ilimitado com o gamepad e as skins Golden Trim e Chrome Steel
+• A versão grátis agora mostra banners em algumas telas
+• Os layouts de gamepad têm tempo grátis, e mais alguns minutos quando você volta depois de um tempo; um anúncio curto adiciona mais
+• Os layouts de teclado, mouse e controle remoto não têm limite de tempo
+• Uma única pergunta sobre seu ano de nascimento
+</pt-BR>
+<ru-RU>
+• Новое: PocketPad Pro, необязательная разовая покупка: без рекламы, неограниченная игра с геймпадом и скины Golden Trim и Chrome Steel
+• В бесплатной версии на некоторых экранах теперь есть баннеры
+• В раскладках геймпада есть бесплатное время и ещё несколько минут, когда вы возвращаетесь позже; короткая реклама добавит больше
+• Раскладки клавиатуры, мыши и пульта без ограничения по времени
+• Один раз спросим год вашего рождения
+</ru-RU>
+<th>
+• ใหม่: PocketPad Pro ซื้อครั้งเดียวและเลือกซื้อได้ตามต้องการ ไม่มีโฆษณา เล่นเกมแพดได้ไม่จำกัด พร้อมสกิน Golden Trim และ Chrome Steel
+• เวอร์ชันฟรีจะแสดงแบนเนอร์โฆษณาในบางหน้าจอ
+• เลย์เอาต์เกมแพดมีเวลาเล่นฟรี และได้เพิ่มอีกไม่กี่นาทีเมื่อกลับมาหลังจากผ่านไปสักพัก ดูโฆษณาสั้นๆ เพื่อเพิ่มเวลา
+• เลย์เอาต์คีย์บอร์ด เมาส์ และรีโมตไม่จำกัดเวลา
+• ถามปีเกิดของคุณเพียงครั้งเดียว
+</th>
+<tr-TR>
+• Yeni: PocketPad Pro, isteğe bağlı tek seferlik satın alma: reklamsız, sınırsız gamepad oyunu, Golden Trim ve Chrome Steel görünümleri
+• Ücretsiz sürüm artık bazı ekranlarda banner reklam gösteriyor
+• Gamepad düzenlerinde ücretsiz süre var, bir süre sonra dönünce birkaç dakika daha; kısa bir reklam daha fazlasını ekler
+• Klavye, fare ve kumanda düzenlerinde süre sınırı yok
+• Doğum yılın bir kez sorulur
+</tr-TR>
+<vi>
+• Mới: PocketPad Pro, gói mua một lần không bắt buộc: không quảng cáo, chơi tay cầm không giới hạn, kèm skin Golden Trim và Chrome Steel
+• Bản miễn phí nay hiển thị quảng cáo biểu ngữ ở một số màn hình
+• Bố cục tay cầm có thời gian chơi miễn phí, và thêm vài phút khi bạn quay lại sau một lúc; quảng cáo ngắn sẽ cộng thêm giờ
+• Bố cục bàn phím, chuột và điều khiển từ xa không giới hạn thời gian
+• Hỏi năm sinh của bạn một lần duy nhất
+</vi>
+<zh-CN>
+• 新增：PocketPad Pro，可选的一次性购买：无广告、手柄无限畅玩，并含 Golden Trim 和 Chrome Steel 皮肤
+• 免费版现在会在部分界面显示横幅广告
+• 手柄布局附带免费游玩时间，过一段时间再回来还会有几分钟；观看短广告可增加更多
+• 键盘、鼠标和遥控器布局没有时间限制
+• 会询问一次你的出生年份
+</zh-CN>
+<zh-TW>
+• 新增：PocketPad Pro，可選的一次性購買：無廣告、手把無限暢玩，並含 Golden Trim 和 Chrome Steel 外觀
+• 免費版現在會在部分畫面顯示橫幅廣告
+• 手把版面附有免費遊玩時間，過一段時間再回來還會有幾分鐘；觀看短廣告可增加更多
+• 鍵盤、滑鼠和遙控器版面沒有時間限制
+• 會詢問一次你的出生年份
+</zh-TW>

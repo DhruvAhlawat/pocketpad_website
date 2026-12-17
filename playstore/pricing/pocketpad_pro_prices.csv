@@ -1,0 +1,173 @@
+country_code,country_name,income_group,buyer_currency,price_local,price_display,approx_usd,rule,notes
+AL,Albania,Upper-middle income,USD,0.99,US$ 0.99,0.99,usd_0.99,No local currency on Play: buyers are charged in USD. Play min USD 0.05.
+DZ,Algeria,Upper-middle income,DZD,140.00,140 DA,1.01,approx_usd_0.99,Play min DZD 7.90.
+AO,Angola,Lower-middle income,USD,0.99,US$ 0.99,0.99,usd_0.99,No local currency on Play: buyers are charged in USD. Play min USD 0.05.
+AG,Antigua & Barbuda,High income,USD,,auto from USD 2.99 (US$ 2.99),2.99,auto_usd_2.99,Leave blank: keep Play automatic price from the USD 2.99 default. Local figure is a plain FX reference only (Play applies its own rounding and taxes). No local currency on Play: buyers are charged in USD.
+AR,Argentina,Upper-middle income,ARS,1600.00,$ 1.600,0.98,approx_usd_0.99,Play min ARS 74.75. ARS is volatile (high inflation): recheck the rate shortly before publishing.
+AM,Armenia,Upper-middle income,USD,0.99,US$ 0.99,0.99,usd_0.99,No local currency on Play: buyers are charged in USD. Play min USD 0.05.
+AW,Aruba,High income,USD,,auto from USD 2.99 (US$ 2.99),2.99,auto_usd_2.99,Leave blank: keep Play automatic price from the USD 2.99 default. Local figure is a plain FX reference only (Play applies its own rounding and taxes). No local currency on Play: buyers are charged in USD.
+AU,Australia,High income,AUD,,auto from USD 2.99 (about A$4.58),2.99,auto_usd_2.99,Leave blank: keep Play automatic price from the USD 2.99 default. Local figure is a plain FX reference only (Play applies its own rounding and taxes).
+AT,Austria,High income,EUR,,"auto from USD 2.99 (about 2,77 €)",2.99,auto_usd_2.99,Leave blank: keep Play automatic price from the USD 2.99 default. Local figure is a plain FX reference only (Play applies its own rounding and taxes).
+AZ,Azerbaijan,Upper-middle income,AZN,1.69,"1,69 ₼",0.99,approx_usd_0.99,Play min AZN 0.08.
+BS,Bahamas,High income,USD,,auto from USD 2.99 (US$ 2.99),2.99,auto_usd_2.99,Leave blank: keep Play automatic price from the USD 2.99 default. Local figure is a plain FX reference only (Play applies its own rounding and taxes). No local currency on Play: buyers are charged in USD.
+BH,Bahrain,High income,USD,,auto from USD 2.99 (US$ 2.99),2.99,auto_usd_2.99,Leave blank: keep Play automatic price from the USD 2.99 default. Local figure is a plain FX reference only (Play applies its own rounding and taxes).
+BD,Bangladesh,Lower-middle income,BDT,120.00,৳120,0.96,approx_usd_0.99,Play min BDT 5.00.
+BY,Belarus,Upper-middle income,USD,0.99,US$ 0.99,0.99,usd_0.99,"No local currency on Play: buyers are charged in USD. Play min USD 0.05. UNSURE: Play table shows purchases available, but Play notes that purchases of paid apps are blocked in Belarus for compliance. In-app purchases may or may not go through. Price set anyway (harmless if blocked)."
+BE,Belgium,High income,EUR,,"auto from USD 2.99 (about 2,77 €)",2.99,auto_usd_2.99,Leave blank: keep Play automatic price from the USD 2.99 default. Local figure is a plain FX reference only (Play applies its own rounding and taxes).
+BZ,Belize,Upper-middle income,USD,0.99,US$ 0.99,0.99,usd_0.99,No local currency on Play: buyers are charged in USD. Play min USD 0.05.
+BJ,Benin,Lower-middle income,EUR,0.99,"0,99 €",1.07,approx_usd_0.99,No local currency on Play: buyers are charged in EUR. EUR 0.99 chosen as the natural euro price point (about US$1.07). Play min EUR 0.05.
+BM,Bermuda,High income,USD,,auto from USD 2.99 (US$ 2.99),2.99,auto_usd_2.99,Leave blank: keep Play automatic price from the USD 2.99 default. Local figure is a plain FX reference only (Play applies its own rounding and taxes).
+BO,Bolivia,Lower-middle income,BOB,11.99,"Bs 11,99",0.99,approx_usd_0.99,Play min BOB 0.40.
+BA,Bosnia & Herzegovina,Upper-middle income,USD,0.99,US$ 0.99,0.99,usd_0.99,No local currency on Play: buyers are charged in USD. Play min USD 0.05.
+BW,Botswana,Upper-middle income,USD,0.99,US$ 0.99,0.99,usd_0.99,No local currency on Play: buyers are charged in USD. Play min USD 0.05.
+BR,Brazil,Upper-middle income,BRL,5.49,"R$ 5,49",0.95,approx_usd_0.99,Play min BRL 0.30.
+VG,British Virgin Islands,High income,USD,,auto from USD 2.99 (US$ 2.99),2.99,auto_usd_2.99,Leave blank: keep Play automatic price from the USD 2.99 default. Local figure is a plain FX reference only (Play applies its own rounding and taxes).
+BG,Bulgaria,High income,EUR,,"auto from USD 2.99 (about 2,77 €)",2.99,auto_usd_2.99,Leave blank: keep Play automatic price from the USD 2.99 default. Local figure is a plain FX reference only (Play applies its own rounding and taxes). Bulgaria now prices in EUR on Play.
+BF,Burkina Faso,Low income,EUR,0.99,"0,99 €",1.07,approx_usd_0.99,No local currency on Play: buyers are charged in EUR. EUR 0.99 chosen as the natural euro price point (about US$1.07). Play min EUR 0.05.
+KH,Cambodia,Lower-middle income,USD,0.99,US$ 0.99,0.99,usd_0.99,Play min USD 0.05.
+CM,Cameroon,Lower-middle income,XAF,600,600 FCFA,0.99,approx_usd_0.99,Play min XAF 30.
+CA,Canada,High income,CAD,,auto from USD 2.99 (about CA$4.30),2.99,auto_usd_2.99,Leave blank: keep Play automatic price from the USD 2.99 default. Local figure is a plain FX reference only (Play applies its own rounding and taxes).
+CV,Cape Verde,Upper-middle income,USD,0.99,US$ 0.99,0.99,usd_0.99,No local currency on Play: buyers are charged in USD. Play min USD 0.05.
+KY,Cayman Islands,High income,USD,,auto from USD 2.99 (US$ 2.99),2.99,auto_usd_2.99,Leave blank: keep Play automatic price from the USD 2.99 default. Local figure is a plain FX reference only (Play applies its own rounding and taxes).
+TD,Chad,Low income,USD,0.99,US$ 0.99,0.99,usd_0.99,No local currency on Play: buyers are charged in USD. Play min USD 0.05.
+CL,Chile,High income,CLP,,auto from USD 2.99 (about $3.097),2.99,auto_usd_2.99,Leave blank: keep Play automatic price from the USD 2.99 default. Local figure is a plain FX reference only (Play applies its own rounding and taxes).
+CO,Colombia,Upper-middle income,COP,3500,$ 3.500,1.00,approx_usd_0.99,Play min COP 221.
+KM,Comoros,Lower-middle income,USD,0.99,US$ 0.99,0.99,usd_0.99,No local currency on Play: buyers are charged in USD. Play min USD 0.05.
+CG,Congo - Brazzaville,Lower-middle income,USD,0.99,US$ 0.99,0.99,usd_0.99,No local currency on Play: buyers are charged in USD. Play min USD 0.05.
+CD,Congo - Kinshasa,Low income,USD,0.99,US$ 0.99,0.99,usd_0.99,No local currency on Play: buyers are charged in USD. Play min USD 0.05.
+CR,Costa Rica,High income,CRC,,auto from USD 2.99 (about ₡1.331),2.99,auto_usd_2.99,Leave blank: keep Play automatic price from the USD 2.99 default. Local figure is a plain FX reference only (Play applies its own rounding and taxes).
+HR,Croatia,High income,EUR,,"auto from USD 2.99 (about 2,77 €)",2.99,auto_usd_2.99,Leave blank: keep Play automatic price from the USD 2.99 default. Local figure is a plain FX reference only (Play applies its own rounding and taxes). Croatia prices in EUR (HRK replaced).
+CY,Cyprus,High income,EUR,,"auto from USD 2.99 (about 2,77 €)",2.99,auto_usd_2.99,Leave blank: keep Play automatic price from the USD 2.99 default. Local figure is a plain FX reference only (Play applies its own rounding and taxes).
+CZ,Czechia,High income,CZK,,"auto from USD 2.99 (about 67,81 Kč)",2.99,auto_usd_2.99,Leave blank: keep Play automatic price from the USD 2.99 default. Local figure is a plain FX reference only (Play applies its own rounding and taxes).
+CI,Côte d’Ivoire,Lower-middle income,XOF,600,600 F CFA,0.99,approx_usd_0.99,Play min XOF 30.
+DK,Denmark,High income,DKK,,"auto from USD 2.99 (about 20,67 kr.)",2.99,auto_usd_2.99,Leave blank: keep Play automatic price from the USD 2.99 default. Local figure is a plain FX reference only (Play applies its own rounding and taxes). Includes Greenland and Faroe Islands (per Play).
+DJ,Djibouti,Lower-middle income,USD,0.99,US$ 0.99,0.99,usd_0.99,No local currency on Play: buyers are charged in USD. Play min USD 0.05.
+DM,Dominica,Upper-middle income,USD,0.99,US$ 0.99,0.99,usd_0.99,No local currency on Play: buyers are charged in USD. Play min USD 0.05.
+DO,Dominican Republic,Upper-middle income,USD,0.99,US$ 0.99,0.99,usd_0.99,No local currency on Play: buyers are charged in USD. Play min USD 0.05.
+EC,Ecuador,Upper-middle income,USD,0.99,US$ 0.99,0.99,usd_0.99,Play min USD 0.05.
+EG,Egypt,Lower-middle income,EGP,54.99,E£54.99,1.01,approx_usd_0.99,Play min EGP 0.90. EGP is volatile: recheck the rate before publishing.
+SV,El Salvador,Upper-middle income,USD,0.99,US$ 0.99,0.99,usd_0.99,Play min USD 0.05.
+ER,Eritrea,Low income,USD,0.99,US$ 0.99,0.99,usd_0.99,No local currency on Play: buyers are charged in USD. Play min USD 0.05.
+EE,Estonia,High income,EUR,,"auto from USD 2.99 (about 2,77 €)",2.99,auto_usd_2.99,Leave blank: keep Play automatic price from the USD 2.99 default. Local figure is a plain FX reference only (Play applies its own rounding and taxes).
+ET,Ethiopia,Low income,ETB,160.00,Br 160,0.99,approx_usd_0.99,"Play min ETB 7.92. Newly classified by the World Bank in FY27 (low income). Birr is volatile, recheck the rate before publishing."
+FJ,Fiji,Upper-middle income,USD,0.99,US$ 0.99,0.99,usd_0.99,No local currency on Play: buyers are charged in USD. Play min USD 0.05.
+FI,Finland,High income,EUR,,"auto from USD 2.99 (about 2,77 €)",2.99,auto_usd_2.99,Leave blank: keep Play automatic price from the USD 2.99 default. Local figure is a plain FX reference only (Play applies its own rounding and taxes). Includes Aland Islands (per Play).
+FR,France,High income,EUR,,"auto from USD 2.99 (about 2,77 €)",2.99,auto_usd_2.99,"Leave blank: keep Play automatic price from the USD 2.99 default. Local figure is a plain FX reference only (Play applies its own rounding and taxes). Includes French overseas territories such as Reunion, Guadeloupe, Martinique, French Guiana, Mayotte, New Caledonia, French Polynesia (per Play)."
+GA,Gabon,Upper-middle income,EUR,0.99,"0,99 €",1.07,approx_usd_0.99,No local currency on Play: buyers are charged in EUR. EUR 0.99 chosen as the natural euro price point (about US$1.07). Play min EUR 0.05.
+GM,Gambia,Low income,USD,0.99,US$ 0.99,0.99,usd_0.99,No local currency on Play: buyers are charged in USD. Play min USD 0.05.
+GE,Georgia,Upper-middle income,GEL,2.49,"2,49 ₾",0.96,approx_usd_0.99,Play min GEL 0.20.
+DE,Germany,High income,EUR,,"auto from USD 2.99 (about 2,77 €)",2.99,auto_usd_2.99,Leave blank: keep Play automatic price from the USD 2.99 default. Local figure is a plain FX reference only (Play applies its own rounding and taxes).
+GH,Ghana,Lower-middle income,GHS,11.99,GH₵11.99,1.00,approx_usd_0.99,Play min GHS 0.70.
+GI,Gibraltar,High income,GBP,,auto from USD 2.99 (about £2.31),2.99,auto_usd_2.99,Leave blank: keep Play automatic price from the USD 2.99 default. Local figure is a plain FX reference only (Play applies its own rounding and taxes).
+GR,Greece,High income,EUR,,"auto from USD 2.99 (about 2,77 €)",2.99,auto_usd_2.99,Leave blank: keep Play automatic price from the USD 2.99 default. Local figure is a plain FX reference only (Play applies its own rounding and taxes).
+GD,Grenada,Upper-middle income,USD,0.99,US$ 0.99,0.99,usd_0.99,No local currency on Play: buyers are charged in USD. Play min USD 0.05.
+GT,Guatemala,Upper-middle income,USD,0.99,US$ 0.99,0.99,usd_0.99,No local currency on Play: buyers are charged in USD. Play min USD 0.05.
+GN,Guinea,Lower-middle income,USD,0.99,US$ 0.99,0.99,usd_0.99,No local currency on Play: buyers are charged in USD. Play min USD 0.05.
+GW,Guinea-Bissau,Low income,EUR,0.99,"0,99 €",1.07,approx_usd_0.99,No local currency on Play: buyers are charged in EUR. EUR 0.99 chosen as the natural euro price point (about US$1.07). Play min EUR 0.05.
+HT,Haiti,Lower-middle income,USD,0.99,US$ 0.99,0.99,usd_0.99,No local currency on Play: buyers are charged in USD. Play min USD 0.05.
+HN,Honduras,Lower-middle income,USD,0.99,US$ 0.99,0.99,usd_0.99,No local currency on Play: buyers are charged in USD. Play min USD 0.05.
+HK,Hong Kong,High income,HKD,,auto from USD 2.99 (about HK$23.41),2.99,auto_usd_2.99,Leave blank: keep Play automatic price from the USD 2.99 default. Local figure is a plain FX reference only (Play applies its own rounding and taxes).
+HU,Hungary,High income,HUF,,auto from USD 2.99 (about 1 018 Ft),2.99,auto_usd_2.99,Leave blank: keep Play automatic price from the USD 2.99 default. Local figure is a plain FX reference only (Play applies its own rounding and taxes).
+IS,Iceland,High income,EUR,,"auto from USD 2.99 (about 2,77 €)",2.99,auto_usd_2.99,Leave blank: keep Play automatic price from the USD 2.99 default. Local figure is a plain FX reference only (Play applies its own rounding and taxes). No local currency on Play: buyers are charged in EUR.
+IN,India,Lower-middle income,INR,149.00,₹149,1.61,india_149,Play min INR 4.00. Owner-fixed price.
+ID,Indonesia,Upper-middle income,IDR,18000,Rp 18.000,0.98,approx_usd_0.99,"Play min IDR 1,000."
+IQ,Iraq,Upper-middle income,IQD,1500,"1,500 IQD",0.98,approx_usd_0.99,Play min IQD 80.
+IE,Ireland,High income,EUR,,auto from USD 2.99 (about €2.77),2.99,auto_usd_2.99,Leave blank: keep Play automatic price from the USD 2.99 default. Local figure is a plain FX reference only (Play applies its own rounding and taxes).
+IL,Israel,High income,ILS,,auto from USD 2.99 (about ₪9.94),2.99,auto_usd_2.99,Leave blank: keep Play automatic price from the USD 2.99 default. Local figure is a plain FX reference only (Play applies its own rounding and taxes).
+IT,Italy,High income,EUR,,"auto from USD 2.99 (about 2,77 €)",2.99,auto_usd_2.99,Leave blank: keep Play automatic price from the USD 2.99 default. Local figure is a plain FX reference only (Play applies its own rounding and taxes).
+JM,Jamaica,Upper-middle income,USD,0.99,US$ 0.99,0.99,usd_0.99,No local currency on Play: buyers are charged in USD. Play min USD 0.05.
+JP,Japan,High income,JPY,,auto from USD 2.99 (about ¥482),2.99,auto_usd_2.99,Leave blank: keep Play automatic price from the USD 2.99 default. Local figure is a plain FX reference only (Play applies its own rounding and taxes).
+JO,Jordan,Upper-middle income,JOD,0.700,JOD 0.700,0.99,approx_usd_0.99,Play min JOD 0.050. Moved from lower-middle to upper-middle income in FY27. JOD uses 3 decimals.
+KZ,Kazakhstan,Upper-middle income,KZT,450.00,450 ₸,0.96,approx_usd_0.99,Play min KZT 25.00.
+KE,Kenya,Lower-middle income,KES,129.00,KSh 129,0.99,approx_usd_0.99,Play min KES 6.40.
+KW,Kuwait,High income,USD,,auto from USD 2.99 (US$ 2.99),2.99,auto_usd_2.99,Leave blank: keep Play automatic price from the USD 2.99 default. Local figure is a plain FX reference only (Play applies its own rounding and taxes).
+KG,Kyrgyzstan,Lower-middle income,USD,0.99,US$ 0.99,0.99,usd_0.99,No local currency on Play: buyers are charged in USD. Play min USD 0.05.
+LA,Laos,Lower-middle income,USD,0.99,US$ 0.99,0.99,usd_0.99,No local currency on Play: buyers are charged in USD. Play min USD 0.05.
+LV,Latvia,High income,EUR,,"auto from USD 2.99 (about 2,77 €)",2.99,auto_usd_2.99,Leave blank: keep Play automatic price from the USD 2.99 default. Local figure is a plain FX reference only (Play applies its own rounding and taxes).
+LB,Lebanon,Lower-middle income,USD,0.99,US$ 0.99,0.99,usd_0.99,No local currency on Play: buyers are charged in USD. Play min USD 0.05.
+LR,Liberia,Low income,USD,0.99,US$ 0.99,0.99,usd_0.99,No local currency on Play: buyers are charged in USD. Play min USD 0.05.
+LY,Libya,Upper-middle income,USD,0.99,US$ 0.99,0.99,usd_0.99,No local currency on Play: buyers are charged in USD. Play min USD 0.05.
+LI,Liechtenstein,High income,CHF,,auto from USD 2.99 (about CHF 2.58),2.99,auto_usd_2.99,Leave blank: keep Play automatic price from the USD 2.99 default. Local figure is a plain FX reference only (Play applies its own rounding and taxes).
+LT,Lithuania,High income,EUR,,"auto from USD 2.99 (about 2,77 €)",2.99,auto_usd_2.99,Leave blank: keep Play automatic price from the USD 2.99 default. Local figure is a plain FX reference only (Play applies its own rounding and taxes).
+LU,Luxembourg,High income,EUR,,"auto from USD 2.99 (about 2,77 €)",2.99,auto_usd_2.99,Leave blank: keep Play automatic price from the USD 2.99 default. Local figure is a plain FX reference only (Play applies its own rounding and taxes).
+MO,Macao,High income,MOP,,auto from USD 2.99 (about MOP$24.12),2.99,auto_usd_2.99,Leave blank: keep Play automatic price from the USD 2.99 default. Local figure is a plain FX reference only (Play applies its own rounding and taxes).
+MY,Malaysia,Upper-middle income,MYR,3.99,RM 3.99,0.96,approx_usd_0.99,Play min MYR 0.30.
+MV,Maldives,Upper-middle income,USD,0.99,US$ 0.99,0.99,usd_0.99,No local currency on Play: buyers are charged in USD. Play min USD 0.05.
+ML,Mali,Low income,EUR,0.99,"0,99 €",1.07,approx_usd_0.99,No local currency on Play: buyers are charged in EUR. EUR 0.99 chosen as the natural euro price point (about US$1.07). Play min EUR 0.05.
+MT,Malta,High income,EUR,,auto from USD 2.99 (about €2.77),2.99,auto_usd_2.99,Leave blank: keep Play automatic price from the USD 2.99 default. Local figure is a plain FX reference only (Play applies its own rounding and taxes). No local currency on Play: buyers are charged in EUR.
+MU,Mauritius,Upper-middle income,USD,0.99,US$ 0.99,0.99,usd_0.99,No local currency on Play: buyers are charged in USD. Play min USD 0.05.
+MX,Mexico,Upper-middle income,MXN,19.00,$19.00,0.96,approx_usd_0.99,Play min MXN 1.20.
+FM,Micronesia,Upper-middle income,USD,0.99,US$ 0.99,0.99,usd_0.99,Play min USD 0.05. Moved from lower-middle to upper-middle income in FY27.
+MD,Moldova,Upper-middle income,USD,0.99,US$ 0.99,0.99,usd_0.99,No local currency on Play: buyers are charged in USD. Play min USD 0.05.
+MC,Monaco,High income,EUR,,"auto from USD 2.99 (about 2,77 €)",2.99,auto_usd_2.99,Leave blank: keep Play automatic price from the USD 2.99 default. Local figure is a plain FX reference only (Play applies its own rounding and taxes).
+MN,Mongolia,Upper-middle income,MNT,3500.00,"₮3,500",0.97,approx_usd_0.99,Play min MNT 170.00.
+MA,Morocco,Lower-middle income,MAD,9.99,"9,99 DH",0.98,approx_usd_0.99,Play min MAD 0.60.
+MZ,Mozambique,Low income,USD,0.99,US$ 0.99,0.99,usd_0.99,No local currency on Play: buyers are charged in USD. Play min USD 0.05.
+MM,Myanmar (Burma),Lower-middle income,MMK,2100,"K 2,100",0.99,approx_usd_0.99,"Play min MMK 100. UNSURE: the source rate is close to the official kyat rate; the parallel market rate is much weaker, so the real USD value may be lower than shown."
+NA,Namibia,Lower-middle income,USD,0.99,US$ 0.99,0.99,usd_0.99,No local currency on Play: buyers are charged in USD. Play min USD 0.05.
+NP,Nepal,Lower-middle income,USD,0.99,US$ 0.99,0.99,usd_0.99,No local currency on Play: buyers are charged in USD. Play min USD 0.05.
+NL,Netherlands,High income,EUR,,"auto from USD 2.99 (about 2,77 €)",2.99,auto_usd_2.99,Leave blank: keep Play automatic price from the USD 2.99 default. Local figure is a plain FX reference only (Play applies its own rounding and taxes).
+NZ,New Zealand,High income,NZD,,auto from USD 2.99 (about NZ$5.55),2.99,auto_usd_2.99,Leave blank: keep Play automatic price from the USD 2.99 default. Local figure is a plain FX reference only (Play applies its own rounding and taxes).
+NI,Nicaragua,Lower-middle income,USD,0.99,US$ 0.99,0.99,usd_0.99,No local currency on Play: buyers are charged in USD. Play min USD 0.05.
+NE,Niger,Low income,EUR,0.99,"0,99 €",1.07,approx_usd_0.99,No local currency on Play: buyers are charged in EUR. EUR 0.99 chosen as the natural euro price point (about US$1.07). Play min EUR 0.05.
+NG,Nigeria,Lower-middle income,NGN,1400.00,"₦1,400",1.01,approx_usd_0.99,Play min NGN 25.00. NGN is volatile: recheck the rate before publishing.
+MK,North Macedonia,Upper-middle income,USD,0.99,US$ 0.99,0.99,usd_0.99,No local currency on Play: buyers are charged in USD. Play min USD 0.05.
+NO,Norway,High income,NOK,,"auto from USD 2.99 (about kr 29,77)",2.99,auto_usd_2.99,Leave blank: keep Play automatic price from the USD 2.99 default. Local figure is a plain FX reference only (Play applies its own rounding and taxes). Includes Svalbard and Jan Mayen (per Play).
+OM,Oman,High income,USD,,auto from USD 2.99 (US$ 2.99),2.99,auto_usd_2.99,Leave blank: keep Play automatic price from the USD 2.99 default. Local figure is a plain FX reference only (Play applies its own rounding and taxes).
+PK,Pakistan,Lower-middle income,PKR,279.00,Rs 279,1.01,approx_usd_0.99,Play min PKR 10.00.
+PA,Panama,High income,USD,,auto from USD 2.99 (US$ 2.99),2.99,auto_usd_2.99,Leave blank: keep Play automatic price from the USD 2.99 default. Local figure is a plain FX reference only (Play applies its own rounding and taxes).
+PG,Papua New Guinea,Lower-middle income,USD,0.99,US$ 0.99,0.99,usd_0.99,No local currency on Play: buyers are charged in USD. Play min USD 0.05.
+PY,Paraguay,Upper-middle income,PYG,6000,₲ 6.000,0.95,approx_usd_0.99,Play min PYG 400.
+PE,Peru,Upper-middle income,PEN,3.49,S/ 3.49,1.01,approx_usd_0.99,Play min PEN 0.30.
+PH,Philippines,Upper-middle income,PHP,65.00,₱65.00,1.01,approx_usd_0.99,Play min PHP 3.00. Moved from lower-middle to upper-middle income in FY27.
+PL,Poland,High income,PLN,,"auto from USD 2.99 (about 12,37 zł)",2.99,auto_usd_2.99,Leave blank: keep Play automatic price from the USD 2.99 default. Local figure is a plain FX reference only (Play applies its own rounding and taxes).
+PT,Portugal,High income,EUR,,"auto from USD 2.99 (about 2,77 €)",2.99,auto_usd_2.99,Leave blank: keep Play automatic price from the USD 2.99 default. Local figure is a plain FX reference only (Play applies its own rounding and taxes).
+QA,Qatar,High income,QAR,,auto from USD 2.99 (about QAR 10.88),2.99,auto_usd_2.99,Leave blank: keep Play automatic price from the USD 2.99 default. Local figure is a plain FX reference only (Play applies its own rounding and taxes).
+RO,Romania,High income,RON,,"auto from USD 2.99 (about 14,77 lei)",2.99,auto_usd_2.99,Leave blank: keep Play automatic price from the USD 2.99 default. Local figure is a plain FX reference only (Play applies its own rounding and taxes).
+RW,Rwanda,Low income,USD,0.99,US$ 0.99,0.99,usd_0.99,No local currency on Play: buyers are charged in USD. Play min USD 0.05.
+WS,Samoa,Upper-middle income,USD,0.99,US$ 0.99,0.99,usd_0.99,No local currency on Play: buyers are charged in USD. Play min USD 0.05.
+SM,San Marino,High income,EUR,,"auto from USD 2.99 (about 2,77 €)",2.99,auto_usd_2.99,Leave blank: keep Play automatic price from the USD 2.99 default. Local figure is a plain FX reference only (Play applies its own rounding and taxes).
+SA,Saudi Arabia,High income,SAR,,auto from USD 2.99 (about SAR 11.21),2.99,auto_usd_2.99,Leave blank: keep Play automatic price from the USD 2.99 default. Local figure is a plain FX reference only (Play applies its own rounding and taxes).
+SN,Senegal,Lower-middle income,XOF,600,600 F CFA,0.99,approx_usd_0.99,Play min XOF 30.
+RS,Serbia,Upper-middle income,RSD,109.99,"109,99 RSD",1.01,approx_usd_0.99,Play min RSD 6.00.
+SC,Seychelles,High income,USD,,auto from USD 2.99 (US$ 2.99),2.99,auto_usd_2.99,Leave blank: keep Play automatic price from the USD 2.99 default. Local figure is a plain FX reference only (Play applies its own rounding and taxes). No local currency on Play: buyers are charged in USD.
+SL,Sierra Leone,Low income,USD,0.99,US$ 0.99,0.99,usd_0.99,No local currency on Play: buyers are charged in USD. Play min USD 0.05.
+SG,Singapore,High income,SGD,,auto from USD 2.99 (about S$3.88),2.99,auto_usd_2.99,Leave blank: keep Play automatic price from the USD 2.99 default. Local figure is a plain FX reference only (Play applies its own rounding and taxes).
+SK,Slovakia,High income,EUR,,"auto from USD 2.99 (about 2,77 €)",2.99,auto_usd_2.99,Leave blank: keep Play automatic price from the USD 2.99 default. Local figure is a plain FX reference only (Play applies its own rounding and taxes).
+SI,Slovenia,High income,EUR,,"auto from USD 2.99 (about 2,77 €)",2.99,auto_usd_2.99,Leave blank: keep Play automatic price from the USD 2.99 default. Local figure is a plain FX reference only (Play applies its own rounding and taxes).
+SB,Solomon Islands,Lower-middle income,USD,0.99,US$ 0.99,0.99,usd_0.99,No local currency on Play: buyers are charged in USD. Play min USD 0.05.
+SO,Somalia,Low income,USD,0.99,US$ 0.99,0.99,usd_0.99,No local currency on Play: buyers are charged in USD. Play min USD 0.05.
+ZA,South Africa,Upper-middle income,ZAR,16.99,"R16,99",0.97,approx_usd_0.99,Play min ZAR 0.90.
+KR,South Korea,High income,KRW,,"auto from USD 2.99 (about ₩3,963)",2.99,auto_usd_2.99,Leave blank: keep Play automatic price from the USD 2.99 default. Local figure is a plain FX reference only (Play applies its own rounding and taxes).
+ES,Spain,High income,EUR,,"auto from USD 2.99 (about 2,77 €)",2.99,auto_usd_2.99,"Leave blank: keep Play automatic price from the USD 2.99 default. Local figure is a plain FX reference only (Play applies its own rounding and taxes). Includes Ceuta, Melilla and the Canary Islands (per Play)."
+LK,Sri Lanka,Upper-middle income,LKR,330.00,Rs 330,0.99,approx_usd_0.99,Play min LKR 11.40. Moved from lower-middle to upper-middle income in FY27.
+KN,St. Kitts & Nevis,High income,USD,,auto from USD 2.99 (US$ 2.99),2.99,auto_usd_2.99,Leave blank: keep Play automatic price from the USD 2.99 default. Local figure is a plain FX reference only (Play applies its own rounding and taxes). No local currency on Play: buyers are charged in USD.
+LC,St. Lucia,Upper-middle income,USD,0.99,US$ 0.99,0.99,usd_0.99,No local currency on Play: buyers are charged in USD. Play min USD 0.05.
+SR,Suriname,Upper-middle income,USD,0.99,US$ 0.99,0.99,usd_0.99,No local currency on Play: buyers are charged in USD. Play min USD 0.05.
+SE,Sweden,High income,SEK,,"auto from USD 2.99 (about 31,24 kr)",2.99,auto_usd_2.99,Leave blank: keep Play automatic price from the USD 2.99 default. Local figure is a plain FX reference only (Play applies its own rounding and taxes).
+CH,Switzerland,High income,CHF,,auto from USD 2.99 (about CHF 2.58),2.99,auto_usd_2.99,Leave blank: keep Play automatic price from the USD 2.99 default. Local figure is a plain FX reference only (Play applies its own rounding and taxes).
+TW,Taiwan,High income,TWD,,auto from USD 2.99 (about NT$99),2.99,auto_usd_2.99,"Leave blank: keep Play automatic price from the USD 2.99 default. Local figure is a plain FX reference only (Play applies its own rounding and taxes). Not in the World Bank API country list; the World Bank CLASS table lists ""Taiwan, China"" as high income."
+TJ,Tajikistan,Lower-middle income,USD,0.99,US$ 0.99,0.99,usd_0.99,No local currency on Play: buyers are charged in USD. Play min USD 0.05.
+TZ,Tanzania,Lower-middle income,TZS,2500.00,"TSh 2,500",0.93,approx_usd_0.99,Play min TZS 130.00.
+TH,Thailand,Upper-middle income,THB,35.00,฿35.00,1.03,approx_usd_0.99,Play min THB 2.00.
+TG,Togo,Lower-middle income,EUR,0.99,"0,99 €",1.07,approx_usd_0.99,No local currency on Play: buyers are charged in EUR. EUR 0.99 chosen as the natural euro price point (about US$1.07). Play min EUR 0.05. Moved from low to lower-middle income in FY27.
+TO,Tonga,Upper-middle income,USD,0.99,US$ 0.99,0.99,usd_0.99,No local currency on Play: buyers are charged in USD. Play min USD 0.05.
+TT,Trinidad & Tobago,High income,USD,,auto from USD 2.99 (US$ 2.99),2.99,auto_usd_2.99,Leave blank: keep Play automatic price from the USD 2.99 default. Local figure is a plain FX reference only (Play applies its own rounding and taxes). No local currency on Play: buyers are charged in USD.
+TN,Tunisia,Lower-middle income,USD,0.99,US$ 0.99,0.99,usd_0.99,No local currency on Play: buyers are charged in USD. Play min USD 0.05.
+TM,Turkmenistan,Upper-middle income,USD,0.99,US$ 0.99,0.99,usd_0.99,No local currency on Play: buyers are charged in USD. Play min USD 0.05.
+TC,Turks & Caicos Islands,High income,USD,,auto from USD 2.99 (US$ 2.99),2.99,auto_usd_2.99,Leave blank: keep Play automatic price from the USD 2.99 default. Local figure is a plain FX reference only (Play applies its own rounding and taxes).
+TR,Türkiye,Upper-middle income,TRY,49.99,"₺49,99",0.98,approx_usd_0.99,Play min TRY 0.59.
+UG,Uganda,Low income,USD,0.99,US$ 0.99,0.99,usd_0.99,No local currency on Play: buyers are charged in USD. Play min USD 0.05.
+UA,Ukraine,Upper-middle income,UAH,44.99,"44,99 ₴",0.99,approx_usd_0.99,Play min UAH 2.00.
+AE,United Arab Emirates,High income,AED,,auto from USD 2.99 (about AED 10.98),2.99,auto_usd_2.99,Leave blank: keep Play automatic price from the USD 2.99 default. Local figure is a plain FX reference only (Play applies its own rounding and taxes).
+GB,United Kingdom,High income,GBP,,auto from USD 2.99 (about £2.31),2.99,auto_usd_2.99,Leave blank: keep Play automatic price from the USD 2.99 default. Local figure is a plain FX reference only (Play applies its own rounding and taxes).
+US,United States,High income,USD,,auto from USD 2.99 (US$ 2.99),2.99,auto_usd_2.99,"Leave blank: keep Play automatic price from the USD 2.99 default. Local figure is a plain FX reference only (Play applies its own rounding and taxes). This is the default price: set USD 2.99 as the default, every auto row is converted from it. Includes Puerto Rico, American Samoa, Guam, Marshall Islands, Northern Mariana Islands, Palau and US Virgin Islands (per Play)."
+UY,Uruguay,High income,USD,,auto from USD 2.99 (US$ 2.99),2.99,auto_usd_2.99,Leave blank: keep Play automatic price from the USD 2.99 default. Local figure is a plain FX reference only (Play applies its own rounding and taxes). No local currency on Play: buyers are charged in USD.
+UZ,Uzbekistan,Lower-middle income,UZS,12000.00,12 000 so'm,0.98,approx_usd_0.99,Play min UZS 600.00.
+VU,Vanuatu,Lower-middle income,USD,0.99,US$ 0.99,0.99,usd_0.99,No local currency on Play: buyers are charged in USD. Play min USD 0.05.
+VA,Vatican City,Not classified (treated as high income),EUR,,"auto from USD 2.99 (about 2,77 €)",2.99,auto_usd_2.99,Leave blank: keep Play automatic price from the USD 2.99 default. Local figure is a plain FX reference only (Play applies its own rounding and taxes). UNSURE: not classified by the World Bank; treated as high income (euro area microstate).
+VE,Venezuela,Lower-middle income,USD,0.99,US$ 0.99,0.99,usd_0.99,No local currency on Play: buyers are charged in USD. Play min USD 0.05. Newly classified by the World Bank in FY27 (lower-middle income).
+VN,Vietnam,Upper-middle income,VND,25000,25.000 ₫,0.96,approx_usd_0.99,"Play min VND 1,300. Moved from lower-middle to upper-middle income in FY27."
+YE,Yemen,Low income,USD,0.99,US$ 0.99,0.99,usd_0.99,No local currency on Play: buyers are charged in USD. Play min USD 0.05.
+ZM,Zambia,Lower-middle income,USD,0.99,US$ 0.99,0.99,usd_0.99,No local currency on Play: buyers are charged in USD. Play min USD 0.05.
+ZW,Zimbabwe,Lower-middle income,USD,0.99,US$ 0.99,0.99,usd_0.99,No local currency on Play: buyers are charged in USD. Play min USD 0.05.

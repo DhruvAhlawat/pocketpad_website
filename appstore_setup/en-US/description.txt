@@ -1,0 +1,53 @@
+PocketPad turns your iPhone into a wireless game controller, PC keyboard and mouse, TV remote, media remote and presentation slide controller, all in one app.
+
+Pair over Bluetooth with nothing to install on the other device, and start playing.
+
+USE YOUR PHONE AS A GAMEPAD
+Console-style controller layouts with analog sticks, triggers, D-pad, bumpers and ABXY buttons. Play PC games with your phone as the controller. Tilt-to-steer for racing games. Floating joysticks for natural thumb placement. Fully customizable.
+
+USE YOUR PHONE AS A KEYBOARD & MOUSE
+A large touchpad for mouse control, WASD keys for shooters, a full typing panel and PC keyboard shortcuts (Ctrl+C, Alt+Tab and more). Control your computer from the couch.
+
+USE YOUR PHONE AS A TV REMOTE
+Media Remote layout with volume, play/pause, skip and D-pad navigation. Control Netflix, YouTube, Plex, VLC, Kodi or any media app on your Android TV, Google TV, Fire TV or PC.
+
+USE YOUR PHONE AS A SLIDE CONTROLLER
+Slide Controller layout for PowerPoint, Google Slides, Keynote and Canva. Swipe to go forward or back. Buttons for fullscreen, black screen and white screen. Present wirelessly, no dongle needed.
+
+REMOTE MOUSE & TRACKPAD
+One-finger pointer movement, two-finger scrolling, double-tap to click and dedicated mouse buttons. Navigate your desktop wirelessly.
+
+BLUETOOTH: NOTHING TO INSTALL
+PocketPad shows up as a Bluetooth keyboard, mouse and gamepad. Pair it once from the Bluetooth settings of your PC, Mac, Linux computer, Android TV or Android phone, and you're ready. One pairing covers every layout: switch between gamepad, keyboard, mouse and media keys without pairing again. Works with any device that supports Bluetooth Low Energy.
+
+WI-FI WITH THE WINDOWS COMPANION
+On Windows you can also connect over Wi-Fi with the free PocketPad Companion desktop app. It finds your phone on your network automatically and supports multiplayer: each phone becomes its own game controller on one PC, for couch co-op without buying extra controllers.
+
+FULLY CUSTOMIZABLE
+Build your own layouts with the drag-and-edit layout editor. Resize and move every button, stick, trigger and D-pad. Pick a controller skin, save profiles, copy built-in presets and switch between them.
+
+HOW IT WORKS
+1. Open PocketPad and pick Bluetooth or Wi-Fi (Windows Companion).
+2. For Bluetooth, pair "PocketPad" from your computer or TV's Bluetooth settings.
+3. Pick a layout: Gamepad, Keyboard & Mouse, Media Remote or Slide Controller.
+4. Start playing, typing or presenting.
+
+WORKS WITH
+• Windows 10/11 PC: Bluetooth, or Wi-Fi with the Companion app
+• Mac: Bluetooth
+• Linux: Bluetooth
+• Android TV, Google TV and Fire TV: Bluetooth
+• Android phones and tablets: Bluetooth
+
+KEY FEATURES
+• Low latency over Bluetooth and Wi-Fi
+• Console-style gamepad presets and custom skins
+• Floating joysticks with adjustable sensitivity
+• Tilt-to-steer for racing games
+• Full keyboard with shortcuts, and a mousepad with two-finger scrolling
+• Media keys: play, pause, volume, skip
+• Presentation controller with swipe gestures
+• Custom layouts with a drag-and-edit editor
+• Privacy-first: your controller inputs are never collected
+
+Download PocketPad and start using your iPhone as a wireless controller today.

@@ -10,7 +10,8 @@
     "noEmit": true,
     "lib": ["DOM", "ES2022"],
     "noUnusedLocals": true,
-    "noUnusedParameters": true
+    "noUnusedParameters": true,
+    "resolveJsonModule": true
   },
-  "include": ["src"]
+  "include": ["src", "public/app/**/*.json"]
 }

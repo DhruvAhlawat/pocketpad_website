@@ -1,0 +1,161 @@
+{
+  "key": "A minor",
+  "bpm": 120,
+  "chords": [
+    "Am",
+    "F G",
+    "Fmaj7",
+    "Am",
+    "F",
+    "C",
+    "G",
+    "Am",
+    "F",
+    "C",
+    "G",
+    "Am",
+    "Fmaj7",
+    "G7sus4 G",
+    "Am",
+    "F",
+    "C",
+    "G",
+    "C",
+    "-"
+  ],
+  "sections": [
+    {
+      "bars": [
+        1,
+        2
+      ],
+      "style": "groove",
+      "level": 0.5
+    },
+    {
+      "bars": [
+        3,
+        3
+      ],
+      "style": "build"
+    },
+    {
+      "bars": [
+        4,
+        4
+      ],
+      "style": "drive",
+      "level": 1.0
+    },
+    {
+      "bars": [
+        5,
+        8
+      ],
+      "style": "drive",
+      "level": 0.85
+    },
+    {
+      "bars": [
+        9,
+        9
+      ],
+      "style": "groove",
+      "level": 0.75,
+      "hats": false
+    },
+    {
+      "bars": [
+        10,
+        12
+      ],
+      "style": "groove",
+      "level": 0.82
+    },
+    {
+      "bars": [
+        13,
+        13
+      ],
+      "style": "breakdown",
+      "level": 0.7
+    },
+    {
+      "bars": [
+        14,
+        14
+      ],
+      "style": "build",
+      "level": 0.85
+    },
+    {
+      "bars": [
+        15,
+        18
+      ],
+      "style": "drive",
+      "level": 0.92,
+      "bright": 1.1
+    },
+    {
+      "bars": [
+        19,
+        19
+      ],
+      "style": "hold"
+    },
+    {
+      "bars": [
+        20,
+        20
+      ],
+      "style": "tail"
+    }
+  ],
+  "signature": {
+    "tick": "A6",
+    "tock": "E6",
+    "motif": [
+      0,
+      7,
+      14
+    ],
+    "rhythm": [
+      0,
+      0.5,
+      1.5
+    ]
+  },
+  "typing": "off",
+  "motifs": [],
+  "drops": [
+    {
+      "at": "@drop",
+      "silence": "1/8",
+      "suck": 0.2
+    }
+  ],
+  "silences": [
+    {
+      "from": "@hole",
+      "to": "@drop"
+    }
+  ],
+  "progress": {
+    "match": "join",
+    "kind": "pop"
+  },
+  "payoff": "@drop",
+  "mix": {
+    "music": 1.0,
+    "sfx": 1.0,
+    "reverb": 1.0,
+    "sidechain": 0.55,
+    "duck_db": 3
+  },
+  "master": {
+    "lufs": -14,
+    "ceiling": 0.77,
+    "fade": 1.3
+  }
+}

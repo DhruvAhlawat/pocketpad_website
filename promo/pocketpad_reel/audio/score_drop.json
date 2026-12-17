@@ -1,0 +1,114 @@
+{
+  "key": "A minor",
+  "bpm": 120,
+  "chords": [
+    "Am",
+    "Am Fmaj7",
+    "Fmaj7",
+    "Am",
+    "F",
+    "C",
+    "G",
+    "Am",
+    "F G",
+    "C",
+    "-"
+  ],
+  "sections": [
+    {
+      "bars": [
+        1,
+        2
+      ],
+      "style": "intro"
+    },
+    {
+      "bars": [
+        3,
+        3
+      ],
+      "style": "build"
+    },
+    {
+      "bars": [
+        4,
+        5
+      ],
+      "style": "drive",
+      "level": 1.0
+    },
+    {
+      "bars": [
+        6,
+        7
+      ],
+      "style": "drive",
+      "level": 0.85
+    },
+    {
+      "bars": [
+        8,
+        9
+      ],
+      "style": "drive",
+      "level": 0.92,
+      "bright": 1.1
+    },
+    {
+      "bars": [
+        10,
+        10
+      ],
+      "style": "hold"
+    },
+    {
+      "bars": [
+        11,
+        11
+      ],
+      "style": "tail"
+    }
+  ],
+  "signature": {
+    "tick": "A6",
+    "tock": "E6",
+    "motif": [
+      0,
+      7,
+      14
+    ],
+    "rhythm": [
+      0,
+      0.5,
+      1.5
+    ]
+  },
+  "typing": "off",
+  "motifs": [],
+  "drops": [
+    {
+      "at": "@drop",
+      "silence": "1/8",
+      "suck": 0.2
+    }
+  ],
+  "silences": [
+    {
+      "from": "@hole",
+      "to": "@drop"
+    }
+  ],
+  "payoff": "@drop",
+  "mix": {
+    "music": 1.0,
+    "sfx": 1.0,
+    "reverb": 1.0,
+    "sidechain": 0.55,
+    "duck_db": 3
+  },
+  "master": {
+    "lufs": -14,
+    "ceiling": 0.77,
+    "fade": 1.3
+  }
+}

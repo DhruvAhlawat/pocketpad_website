@@ -31,3 +31,17 @@ cursor_game_development_plan_creation.md
 # Google Drive Backup - Sensitive Files
 credentials.json
 token.json
+
+# Secrets: App Store Connect API keys
+ios_keys/
+*.p8
+
+# Large build and media output kept local (GitHub size limits)
+*.aab
+*.bundle
+promo/instagram_reels/
+promo/pocketpad_reel/deliver/
+promo/pocketpad_reel/public/app/sticks/
+
+# Stray empty files made by a notification hook with a broken Windows path
+*claude-notify-signals*
